@@ -244,11 +244,11 @@
         "todo-comments-nvim": "todo-comments-nvim"
       },
       "locked": {
-        "lastModified": 1797394371,
-        "narHash": "sha256-dyO6Q1zgaDaZF4QWDTrd+R8FfmwIfNB8FNWzKFtEjcE=",
+        "lastModified": 1797444028,
+        "narHash": "sha256-DQTNvIrE8Y0OwYQg7S4tCUskJnQwS24kUAMuDSg+Uuo=",
         "owner": "zmre",
         "repo": "pwnvim",
-        "rev": "28dce71d33c798cb2a65f0196cd40378eab24d1b",
+        "rev": "9158ed610f4eaf3781577457cc6b284825af8cdc",
         "type": "github"
       },
       "original": {
